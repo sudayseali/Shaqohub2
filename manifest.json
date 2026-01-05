@@ -1,0 +1,50 @@
+{
+  "name": "ShaqoHub - Raadista Shaqooyin",
+  "short_name": "ShaqoHub",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "description": "Hel shaqooyin internetka ah oo sugan, kana ilaalo kuwa khiyaanada ah.",
+  "lang": "so",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "1080x1920",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Hoyga ShaqoHub"
+    },
+    {
+      "src": "screenshot2.png",
+      "sizes": "1920x1080",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Desktop View"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Raadi Shaqo",
+      "url": "/#tasks",
+      "icons": [{ "src": "96.png", "sizes": "96x96" }]
+    }
+  ]
+}
